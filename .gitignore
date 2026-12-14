@@ -1,0 +1,24 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets & Environment variables
+.env
+
+# Data & Large Artifacts (оставляем только финальную модель .joblib)
+data/raw/*.csv
+data/processed/*.parquet
+src/models/candidate_model.joblib
+
+# Jupyter & IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.log
